@@ -15,7 +15,7 @@
   <a href="https://sharfrasaqsan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-sharfrasaqsan.vercel.app-bd93f9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:sharfrasaqsan@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-44475a?style=for-the-badge&logo=gmail&logoColor=ff5555" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=sharfrasaqsan&label=Profile%20Views&color=6272a4&style=for-the-badge" alt="Profile Views" />
