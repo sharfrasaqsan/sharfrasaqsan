@@ -7,6 +7,7 @@ on:
   push:
     branches:
       - main
+      - master
 
 permissions:
   contents: write
@@ -19,7 +20,7 @@ jobs:
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: sharfrasaqsan
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
