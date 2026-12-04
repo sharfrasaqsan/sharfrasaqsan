@@ -1,64 +1,114 @@
-<br clear="both">
+<!-- Header Wave Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=210&section=header&text=Sharfras%20Aqsan&fontSize=46&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Performance%20%26%20Technical%20SEO&descAlignY=60&descSize=17" width="100%" alt="Header Banner" />
+</div>
 
-<h2 align="center">Hi 👋! My name is Mohamed Sharfiras, and I'm a web developer from Sri Lanka.</h2>
+<!-- Animated Subtitle -->
+<div align="center">
+  <a href="https://sharfrasaqsan.vercel.app" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=BD93F9&center=true&vCenter=true&width=680&lines=Mohamed+Sharfiras+%E2%80%A2+Web+Developer+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Supabase;Custom+Web+Apps%2C+CRMs%2C+Debugging+%26+Performance;Technical+SEO+%E2%80%A2+AEO+%E2%80%A2+GEO+Optimization" alt="Typing SVG" />
+  </a>
+</div>
 
-###
+<!-- Quick Links Bar -->
+<div align="center">
+  <a href="https://sharfrasaqsan.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-sharfrasaqsan.vercel.app-bd93f9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:sharfrasaqsan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sharfrasaqsan%40gmail.com-44475a?style=for-the-badge&logo=gmail&logoColor=ff5555" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=sharfrasaqsan&label=Profile%20Views&color=6272a4&style=for-the-badge" alt="Profile Views" />
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+<img align="right" width="210" src="https://i.imgflip.com/65efzo.gif" alt="Coding GIF" />
+
+I'm **Mohamed Sharfiras** (Sharfras), a full-stack web developer based in **Sri Lanka** focused on building fast, maintainable web applications from scratch.
+
+- 🚀 **Custom Builds:** Static sites, full-stack web apps, custom **CRMs**, and **CMS** platforms
+- 🔍 **Debugging & Speed:** Full-stack bug fixing, bottleneck diagnosis, and Core Web Vitals optimization
+- 📈 **Search Visibility:** Technical **SEO**, **AEO** (Answer Engine Optimization), and **GEO** (Generative Engine Optimization)
+- 🌐 **Portfolio:** [sharfrasaqsan.vercel.app](https://sharfrasaqsan.vercel.app)
+
+<br clear="both" />
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sharfrasaqsan&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=sharfrasaqsan&locale=en&mode=daily&theme=darcula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sharfrasaqsan&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+
+| Layer | Technologies |
+| :--- | :---: |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css" alt="Frontend Stack" /> |
+| **Backend & Databases** | <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,mongodb,mysql" alt="Backend Stack" /> |
+| **Tools & Deployment** | <img src="https://skillicons.dev/icons?i=git,vercel,figma,npm" alt="Tools Stack" /> |
+
 </div>
 
-###
+<p align="center">
+  <img src="https://img.shields.io/badge/Full--Stack_Debugging-282a36?style=flat-square&logo=bugcrowd&logoColor=ff5555" alt="Full-Stack Debugging" />
+  <img src="https://img.shields.io/badge/Performance_Optimization-282a36?style=flat-square&logo=lighthouse&logoColor=50fa7b" alt="Performance Optimization" />
+  <img src="https://img.shields.io/badge/Technical_SEO-282a36?style=flat-square&logo=googlesearchconsole&logoColor=8be9fd" alt="Technical SEO" />
+  <img src="https://img.shields.io/badge/AEO_%26_GEO-282a36?style=flat-square&logo=openai&logoColor=bd93f9" alt="AEO & GEO" />
+</p>
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+---
 
-###
+## 🚀 Featured Work
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/magento/magento-original.svg" height="30" alt="magento logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
+| Project | Highlights | Link |
+| :--- | :--- | :---: |
+| **Automotive Import Showroom & Staff CRM** | Vehicle inventory showcase paired with an internal staff CRM workflow | [Portfolio](https://sharfrasaqsan.vercel.app) |
+| **Meridian Law Group** | High-trust corporate web presence with structured service architecture | [Portfolio](https://sharfrasaqsan.vercel.app) |
+| **Buhary Janaza Welfare Society (BJWS)** | Multilingual community portal supporting English, Tamil, and Sinhala | [Live Site](https://bjws.vercel.app) |
+| **Personal Portfolio** | Central showcase of custom web builds, case studies, and services | [Live Site](https://sharfrasaqsan.vercel.app) |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sharfrasaqsan&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&border_radius=10&hide_border=false" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=sharfrasaqsan&theme=dracula&border_radius=10&hide_border=false" height="165" alt="GitHub Streak" />
 </div>
 
-###
-
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sharfrasaqsan&layout=compact&card_width=360&langs_count=6&theme=dracula&border_radius=10&hide_border=false" height="165" alt="Top Languages" />
 </div>
 
-###
+---
 
-<br clear="both">
+## 🐍 Contribution Activity
 
-<img src="https://raw.githubusercontent.com/sharfrasaqsan/sharfrasaqsan/output/snake.svg" alt="Snake animation" />
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sharfrasaqsan/sharfrasaqsan/output/snake.svg" alt="Contribution Snake Animation" />
+</div>
 
-###
+---
+
+## 🌐 Connect & Hire
+
+<div align="center">
+  <a href="https://sharfrasaqsan.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height="32" alt="Portfolio" />
+  </a>
+  <a href="mailto:sharfrasaqsan@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Gmail" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="32" alt="LinkedIn" />
+  </a>
+  <a href="https://www.fiverr.com/YOUR_FIVERR" target="_blank">
+    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" height="32" alt="Fiverr" />
+  </a>
+</div>
+
+<!-- Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,50:6272a4,100:282a36&height=110&section=footer" width="100%" alt="Footer Banner" />
+</div>
