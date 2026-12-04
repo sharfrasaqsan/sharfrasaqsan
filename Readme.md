@@ -1,6 +1,6 @@
 <!-- Header Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=210&section=header&text=Sharfras%20Aqsan&fontSize=46&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Performance%20%26%20Technical%20SEO&descAlignY=60&descSize=17" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:6272a4,100:bd93f9&height=210&section=header&text=Sharfras%20Aqsan&fontSize=46&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Performance%20%7C%20Technical%20SEO&descAlignY=60&descSize=17" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Animated Subtitle -->
@@ -15,8 +15,8 @@
   <a href="https://sharfrasaqsan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-sharfrasaqsan.vercel.app-bd93f9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:sharfrasaqsan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sharfrasaqsan%40gmail.com-44475a?style=for-the-badge&logo=gmail&logoColor=ff5555" alt="Email" />
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-44475a?style=for-the-badge&logo=gmail&logoColor=ff5555" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=sharfrasaqsan&label=Profile%20Views&color=6272a4&style=for-the-badge" alt="Profile Views" />
 </div>
@@ -73,12 +73,12 @@ I'm **Mohamed Sharfiras** (Sharfras), a full-stack web developer based in **Sri 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sharfrasaqsan&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&border_radius=10&hide_border=false" height="165" alt="GitHub Stats" />
+  <img src="https://YOUR-STATS-DOMAIN.vercel.app/api?username=sharfrasaqsan&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&border_radius=10&hide_border=false" height="165" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=sharfrasaqsan&theme=dracula&border_radius=10&hide_border=false" height="165" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sharfrasaqsan&layout=compact&card_width=360&langs_count=6&theme=dracula&border_radius=10&hide_border=false" height="165" alt="Top Languages" />
+  <img src="https://YOUR-STATS-DOMAIN.vercel.app/api/top-langs?username=sharfrasaqsan&layout=compact&card_width=360&langs_count=6&theme=dracula&border_radius=10&hide_border=false" height="165" alt="Top Languages" />
 </div>
 
 ---
@@ -86,7 +86,11 @@ I'm **Mohamed Sharfiras** (Sharfras), a full-stack web developer based in **Sri 
 ## 🐍 Contribution Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sharfrasaqsan/sharfrasaqsan/output/snake.svg" alt="Contribution Snake Animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sharfrasaqsan/sharfrasaqsan/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sharfrasaqsan/sharfrasaqsan/output/snake.svg" />
+    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/sharfrasaqsan/sharfrasaqsan/output/snake.svg" />
+  </picture>
 </div>
 
 ---
@@ -97,7 +101,7 @@ I'm **Mohamed Sharfiras** (Sharfras), a full-stack web developer based in **Sri 
   <a href="https://sharfrasaqsan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height="32" alt="Portfolio" />
   </a>
-  <a href="mailto:sharfrasaqsan@gmail.com">
+  <a href="mailto:YOUR_EMAIL@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Gmail" />
   </a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
