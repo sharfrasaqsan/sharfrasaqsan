@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/Portfolio-sharfrasaqsan.vercel.app-bd93f9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:sharfrasaqsan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-44475a?style=for-the-badge&logo=gmail&logoColor=ff5555" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-sharfrasaqsan%40gmail.com-44475a?style=for-the-badge&logo=gmail&logoColor=ff5555" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=sharfrasaqsan&label=Profile%20Views&color=6272a4&style=for-the-badge" alt="Profile Views" />
 </div>
@@ -73,12 +73,12 @@ I'm **Mohamed Sharfiras** (Sharfras), a full-stack web developer based in **Sri 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://YOUR-STATS-DOMAIN.vercel.app/api?username=sharfrasaqsan&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&border_radius=10&hide_border=false" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=sharfrasaqsan&theme=dracula&border_radius=10&hide_border=false" height="165" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sharfrasaqsan&theme=dracula" height="170" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sharfrasaqsan&theme=dracula" height="170" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://YOUR-STATS-DOMAIN.vercel.app/api/top-langs?username=sharfrasaqsan&layout=compact&card_width=360&langs_count=6&theme=dracula&border_radius=10&hide_border=false" height="165" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=sharfrasaqsan&theme=dracula&border_radius=10&hide_border=false" height="170" alt="GitHub Streak" />
 </div>
 
 ---
@@ -101,13 +101,13 @@ I'm **Mohamed Sharfiras** (Sharfras), a full-stack web developer based in **Sri 
   <a href="https://sharfrasaqsan.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height="32" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:sharfrasaqsan@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Gmail" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+  <a href="https://www.linkedin.com/in/sharfiras/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="32" alt="LinkedIn" />
   </a>
-  <a href="https://www.fiverr.com/YOUR_FIVERR" target="_blank">
+  <a href="https://www.fiverr.com/s/X0oB0oP" target="_blank">
     <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" height="32" alt="Fiverr" />
   </a>
 </div>
